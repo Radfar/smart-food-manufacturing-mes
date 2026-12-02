@@ -808,6 +808,7 @@ docs/
 │   ├── MES-Fundamentals.md
 │   ├── MOM-Fundamentals.md
 │   ├── ISA-95-Overview.md
+│   ├── Manufacturing-Types-and-Vendor-Landscape.md
 │   └── ERP-MES-SCADA-Relationship.md
 │
 ├── 02-architecture/
